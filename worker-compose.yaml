@@ -12,9 +12,6 @@ engine:
     iii-worker-manager:
       host: 127.0.0.1
       port: 49134
-    iii-stream:
-      host: 127.0.0.1
-      port: 3112
 
 containers:
   harness:
